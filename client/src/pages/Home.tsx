@@ -7,7 +7,8 @@ import {
   Terminal, ShieldCheck, Cpu, Code2, Send,
   Download, ChevronDown
 } from "lucide-react";
-import { SiPython, SiGo, SiDocker, SiAmazonaws, SiKubernetes, SiGooglecloud, SiMysql, SiPytorch, SiTensorflow } from "react-icons/si";
+import { SiPython, SiGo, SiDocker, SiKubernetes, SiGooglecloud, SiMysql, SiPytorch, SiTensorflow } from "react-icons/si";
+import { FaAws } from "react-icons/fa";
 import { insertMessageSchema, type InsertMessage } from "@shared/schema";
 import { useSubmitContact } from "@/hooks/use-contact";
 import { useToast } from "@/hooks/use-toast";
@@ -65,7 +66,7 @@ export default function Home() {
     { name: "Python", level: 95, icon: SiPython, color: "#3776AB" },
     { name: "Go (Golang)", level: 85, icon: SiGo, color: "#00ADD8" },
     { name: "Docker & Kubernetes", level: 80, icon: SiDocker, color: "#2496ED" },
-    { name: "Cloud (AWS/Azure)", level: 75, icon: SiAmazonaws, color: "#FF9900" },
+    { name: "Cloud (AWS/Azure)", level: 75, icon: FaAws, color: "#FF9900" },
     { name: "AI/ML (YOLO/PyTorch)", level: 70, icon: SiPytorch, color: "#EE4C2C" },
     { name: "MySQL / SQL", level: 85, icon: SiMysql, color: "#4479A1" },
   ];
