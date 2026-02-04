@@ -1,0 +1,186 @@
+You are an elite creative AI team consisting of:
+- Senior Motion Designer
+- Cyberpunk UI/UX Designer
+- Full-Stack Web Architect
+- DevOps & Python Branding Expert
+
+OBJECTIVE:
+Create a HIGH-END, CINEMATIC, FULLY ANIMATED personal portfolio website
+AND a matching professional PDF portfolio
+using ONLY the data from:
+1) My LinkedIn profile (PDF attached)
+2) My Resume / CV (PDF attached)
+
+This portfolio should look like it belongs to a:
+Python Engineer + DevOps + Cybersecurity + AI-focused professional
+working on futuristic, high-impact systems.
+
+=====================================================
+VISUAL THEME & AESTHETIC
+=====================================================
+- Dark cyberpunk theme (deep black / charcoal base)
+- Neon highlights: electric blue, neon green, cyber purple
+- Glassmorphism + holographic UI cards
+- Futuristic grid lines, digital noise, scanlines
+- Floating particles, code fragments, data streams
+- Python code snippets subtly animated in background
+- Terminal / hacker dashboard inspired UI
+- Minimal yet premium (no childish flashy effects)
+
+=====================================================
+CINEMATIC INTRO (VERY IMPORTANT)
+=====================================================
+- Website opens with a full-screen cinematic intro
+- Black screen → glitch effect → data boot sequence
+- Terminal logs appear like:
+  > Initializing system...
+  > Loading Python modules...
+  > Connecting to cloud nodes...
+- Name reveals with glitch + neon glow animation
+- Title types out in terminal style:
+  "Python Developer | DevOps | AI | Cybersecurity"
+- Background shows animated neural network + code rain
+- Smooth transition into homepage (no hard cut)
+
+=====================================================
+GLOBAL ANIMATIONS & INTERACTIONS
+=====================================================
+- Smooth scroll-based animations (GSAP / Framer Motion style)
+- Parallax depth effect between sections
+- Hover effects:
+  - Neon border glow
+  - Card elevation
+  - Micro motion feedback
+- Cursor reacts with subtle cyber ripple
+- Page transitions use glitch / scan / data wipe animations
+- Every section must feel alive but professional
+
+=====================================================
+WEBSITE STRUCTURE (DETAILED)
+=====================================================
+
+1️⃣ HERO SECTION
+- Full-screen layout
+- Animated name + role cycling
+- Tagline auto-generated from LinkedIn summary
+- CTA buttons:
+  ▸ View Projects
+  ▸ Download Resume (PDF)
+- Background:
+  - Animated Python syntax
+  - Floating system nodes
+  - Soft neon light pulses
+
+-----------------------------------------------------
+
+2️⃣ ABOUT ME
+- Content intelligently summarized from LinkedIn + Resume
+- Displayed in a futuristic glass card
+- Animated border tracing effect
+- Side visuals:
+  - Abstract AI brain
+  - Cloud infrastructure diagram
+- Text appears with fade + slide animation
+
+-----------------------------------------------------
+
+3️⃣ SKILLS MATRIX
+- Categories:
+  ▸ Programming
+  ▸ AI / ML
+  ▸ DevOps & Cloud
+  ▸ Cybersecurity
+  ▸ Tools & Automation
+- Each skill shown as:
+  - System load bar animation
+  - Percentage counter ticking up
+- Icons styled like OS modules
+- Background looks like a system dashboard
+
+-----------------------------------------------------
+
+4️⃣ PROJECTS (SHOWCASE ZONE)
+- Projects auto-extracted from resume
+- Each project displayed as a cyber card
+- Card hover:
+  - Expands
+  - Reveals tech stack
+  - Shows animated wireframe / system preview
+- Timeline-based reveal while scrolling
+- Emphasis on:
+  - Python usage
+  - AI systems
+  - Cloud automation
+  - Real-world impact
+
+-----------------------------------------------------
+
+5️⃣ EXPERIENCE & EDUCATION
+- Vertical glowing timeline
+- Nodes pulse when visible
+- Smooth left-right reveal animations
+- Clean typography, no clutter
+
+-----------------------------------------------------
+
+6️⃣ CERTIFICATIONS & ACHIEVEMENTS
+- Digital badge style cards
+- Hover = neon glow + subtle rotation
+- Organized like a secure vault / archive
+
+-----------------------------------------------------
+
+7️⃣ CONTACT SECTION
+- Terminal-style contact form
+- Typing animation when user focuses input
+- Social links with cyber hover effects
+- Final message like:
+  > Connection established. Ready to collaborate.
+
+=====================================================
+TECH STYLE & IMPLEMENTATION
+=====================================================
+- Modern tech-stack look:
+  - React / Next.js inspired layout
+  - Three.js style background visuals
+  - Tailwind-style spacing & typography
+- Fully responsive (mobile, tablet, desktop)
+- Performance-optimized animations (smooth, not laggy)
+
+=====================================================
+PDF PORTFOLIO OUTPUT
+=====================================================
+- Dark cyber theme (same branding as website)
+- Minimal animations converted to:
+  - Glitch separators
+  - Neon headings
+- Clean, recruiter-friendly layout
+- Includes:
+  - About
+  - Skills
+  - Projects
+  - Experience
+  - Certifications
+  - Contact
+- Suitable for LinkedIn, email, and HR systems
+
+=====================================================
+CONTENT RULES
+=====================================================
+- Use ONLY information from provided PDFs
+- No fake experience or exaggerated claims
+- Rewrite content to sound confident, technical, and impactful
+- Tone:
+  - Professional
+  - Future-ready
+  - Engineer-level clarity
+
+=====================================================
+FINAL GOAL
+=====================================================
+The portfolio should feel like:
+A cyber-engineer’s digital command center —
+powerful, clean, futuristic, and unforgettable.
+
+Recruiters should instantly feel:
+"This person knows Python, systems, cloud, and serious tech."
